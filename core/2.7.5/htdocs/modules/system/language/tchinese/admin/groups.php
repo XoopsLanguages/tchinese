@@ -25,7 +25,6 @@ define('_AM_SYSTEM_GROUPS_DELETE', '刪除群組');
 define('_AM_SYSTEM_GROUPS_DESCRIPTION', '群組描述');
 define('_AM_SYSTEM_GROUPS_EDIT', '編輯群組');
 define('_AM_SYSTEM_GROUPS_ERROR_DELETE', '您無法移除此群組');
-define('_AM_SYSTEM_GROUPS_編號', 'ID');
 define('_AM_SYSTEM_GROUPS_NAME', '群組名稱');
 define('_AM_SYSTEM_GROUPS_NB_USERS_BY_GROUPS', '按群組分類的使用者數量');
 define('_AM_SYSTEM_GROUPS_NB_USERS_BY_GROUPS_USERS', '%s 位使用者');
