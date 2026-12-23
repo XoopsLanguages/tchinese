@@ -91,4 +91,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', '啟用內建選單管理系統進行網�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '啟用語言管理');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', '管理語言環境登錄、語言包、健康檢查及網站翻譯覆寫。');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', '以瀏覽器的語言開始');
 define('_MI_SYSTEM_BNAME14', '語言切換器');
