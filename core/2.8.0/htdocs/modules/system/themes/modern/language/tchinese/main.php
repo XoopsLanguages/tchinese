@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', '連結');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', '項目');
+
+// ---- scaffolded for [tchinese] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', '沒有已發布的安全公告涉及已安裝的版本（透過 Packagist 檢查）。');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', '安全公告檢查無法使用。');

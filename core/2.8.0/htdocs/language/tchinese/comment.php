@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', '禁用評論');
 define('_CM_USER', '名稱');
 define('_CM_EMAIL', '電子郵件');
 define('_CM_URL', '網站');
+
+// ---- scaffolded for [tchinese] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', '無法儲存留言。');

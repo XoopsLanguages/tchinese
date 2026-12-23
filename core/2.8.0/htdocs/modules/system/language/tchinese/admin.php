@@ -80,3 +80,7 @@ define('_AM_SYSTEM_ACTIVE', '啟用');
 // Menus
 define('_AM_SYSTEM_MENUS', '選單');
 define('_AM_SYSTEM_MENUS_DESC', '管理網站導覽選單');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', '語言');
+define('_AM_SYSTEM_LANGUAGES_DESC', '管理已安裝的介面語系、語言包狀態以及網站的翻譯覆寫。');

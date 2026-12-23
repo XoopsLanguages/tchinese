@@ -37,3 +37,6 @@ define('_CONTINUE', '繼續');
 define('XOOPS_ERROR_ENCOUNTERED', '錯誤');
 define('XOOPS_ERROR_SEE_BELOW', '請查看下方訊息。');
 define('_FILE_ACCESS_ERROR', '無法存取檔案 %s');
+
+// ---- scaffolded for [tchinese] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', '切換導覽');

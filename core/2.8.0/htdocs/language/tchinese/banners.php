@@ -58,3 +58,8 @@ define('_BANNERS_NO_ID', '未檢測到有效的 ID');
 // 2.7.0
 
 define('_BANNERS_NO_FLASH', '>抱歉，Flash (.swf) 檔案不再受支援。請使用現代的視頻格式。');
+
+// ---- scaffolded for [tchinese] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', '要登出廣告橫幅客戶區嗎？');
+define('_BANNERS_LOGGED_OUT', '您已登出廣告橫幅客戶區。');
+define('_BANNERS_SEND_STATS_CONFIRM', '要將橫幅 %d 的統計資料寄送到您的帳號電子郵件地址嗎？');

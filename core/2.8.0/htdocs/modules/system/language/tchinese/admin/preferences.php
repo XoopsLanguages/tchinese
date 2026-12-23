@@ -322,3 +322,33 @@ define('_MD_AM_TWOFACTORMODEDSC', '「關閉」會暫停所有第二要素驗證
 define('_MD_AM_TWOFACTORMODE_OFF', '關閉（已暫停）');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', '可選');
 
+
+// ---- scaffolded for [tchinese] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', '編輯器');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor 工具列按鈕');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', '顯示在 SCEditor 工具列中的按鈕。它們維持標準的順序與分組；取消勾選某個按鈕即可將其隱藏。只有在 textsanitizer 的 config.php（xoops_data/configs/textsanitizer/）中啟用 mp3 擴充時，才會顯示 mp3 按鈕。');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor 外掛');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', '要載入的 SCEditor 選用外掛：autosave（還原未送出的文字）、autoyoutube（將貼上的 YouTube 連結轉為影片）、plaintext（以純文字貼上）、undo（復原/重做記錄）。');
+define('_MD_AM_SCEDITOR_EMOTICONS', '在 SCEditor 中啟用表情符號嗎？');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', '顯示表情符號按鈕，並在輸入時將表情代碼轉換為圖片。表情圖案來自「系統 > 表情圖案」。');
+define('_MD_AM_SCEDITOR_RESIZE', '允許調整 SCEditor 大小嗎？');
+define('_MD_AM_SCEDITOR_RESIZEDSC', '讓使用者可拖曳下緣來調整編輯器大小。');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', '讓 SCEditor 隨內容增高嗎？');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', '隨著文字增加，自動增加編輯器的高度。');
+define('_MD_AM_SCEDITOR_SPELLCHECK', '在 SCEditor 中啟用拼字檢查嗎？');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', '輸入時使用瀏覽器的拼字檢查功能。');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor 寬度');
+define('_MD_AM_SCEDITOR_WIDTHDSC', '預設寬度，例如 100% 或 600px。自行設定寬度的模組會保留其設定。');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor 高度');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', '預設高度，例如 400px。自行設定高度的模組會保留其設定。');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor 圖片拖放分類');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', '接收拖放或貼到編輯器中的圖片之圖片分類 ID（請參閱「系統 > 圖片」）。0 表示關閉此功能。只有已登入且有權上傳到該分類的使用者才能拖放圖片。');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— 網站預設 —');

@@ -12,7 +12,7 @@ define('_AM_TH_AGENT', '代理');
 define('_AM_TH_TYPE', '類型');
 define('_AM_TH_DESCRIPTION', '描述');
 define('_AM_TH_BADIPS', '不良 IP<br><br><span style="font-weight:normal;">每行寫一個 IP<br>空白表示允許所有 IP</span>');
-define('_AM_TH_GROUP1IPS', '允許 Group=1 的 IP<br><br><span style="font-weight:normal;">每行寫一個 IP。<br>192.168. 表示 192.168.*<br>空白表示允許所有 IP</span>');
+define('_AM_TH_GROUP1IPS', '群組 1 允許的 IP<br><br><span style="font-weight:normal;">每行輸入一個位址或前綴。前綴以點或冒號結尾（192.168. 或 2001:db8:）。<br>請包含您目前的 IP，或留空以允許所有 IP。</span>');
 define('_AM_LABEL_COMPACTLOG', '壓縮日誌');
 define('_AM_BUTTON_COMPACTLOG', '壓縮！');
 define('_AM_JS_COMPACTLOGCONFIRM', '重複的 (IP, 類型) 記錄將被移除');
@@ -73,3 +73,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', '上個月');
 define('_AM_ADMINSTATS_LAST_WEEK', '上週');
 define('_AM_ADMINSTATS_LAST_DAY', '昨天');
 define('_AM_ADMINSTATS_LAST_HOUR', '最後一小時');
+
+// ---- scaffolded for [tchinese] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', '兩份清單均未儲存。請輸入包含您目前 IP 的有效群組 1 位址或前綴，或將此欄位留空以允許所有 IP。');

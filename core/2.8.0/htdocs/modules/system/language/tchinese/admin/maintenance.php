@@ -61,3 +61,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', '筆記錄');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>您可以對您的 XOOPS 安裝進行簡單維護：清除快取和會話表，並對您的資料表進行維護</li>
 </ul>');
+
+// ---- scaffolded for [tchinese] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', '無法建立或保護傾印目錄，因此未寫入傾印檔。');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', '傾印檔已寫入，但無法將其權限限制為僅擁有者可存取 (0600)。請先檢查該檔案，再決定是否保留在伺服器上。');

@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', '未知組');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', '沒有此使用者');
+
+// ---- scaffolded for [tchinese] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', '電子郵件地址無效');

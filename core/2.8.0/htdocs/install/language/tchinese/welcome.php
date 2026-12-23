@@ -19,7 +19,7 @@ $content = '
 <h3>要求</h3>
 <ul>
     <li>WWW 伺服器（<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>、IIS 等）</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 或更高，建議 8.4+</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 或更高，建議 8.5+</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 或更高，建議 8.4.5+ </li>
 </ul>
 <h3>安裝前準備</h3>

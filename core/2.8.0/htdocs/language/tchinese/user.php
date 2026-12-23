@@ -138,3 +138,21 @@ define('_US_DESCRIPTIONMAX', '最大長度：%s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', '您確定要登出嗎？');
+
+// ---- scaffolded for [tchinese] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', '密碼包含不可使用的字元。');
+define('_US_PWDTOOLONG', '密碼超過長度上限。');
+define('_US_FORGETDEVICES', '忘記已記住的裝置');
+define('_US_FORGETDEVICES_CONFIRM', '要讓所有記住此帳號的裝置停止自動登入嗎？這些裝置下次都會要求輸入密碼。其他裝置上已開啟的工作階段會維持到自然結束；若要一併結束，請變更您的密碼。');
+define('_US_FORGETDEVICES_DONE', '已忘記您已記住的裝置。這些裝置下次都會要求輸入密碼。');
+define('_US_FORGETDEVICES_FAILED', '無法忘記您已記住的裝置。請稍後再試。');
+define('_US_REMEMBER_NOT_CLEARED', '此裝置上已記住的登入無法在伺服器上清除。其擁有者可在帳號設定中使用「忘記已記住的裝置」來停用。');
+define('_US_LOGOUT_UNCONFIRMED', '此裝置已登出，但網站無法確認其已記住的登入是否已被取消。如果您認為 Cookie 已被複製，請使用「忘記已記住的裝置」或變更您的密碼。');
+define('_US_REMEMBER_NOT_SAVED', '您已登入，但無法記住此裝置。下次需要輸入密碼。');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', '網站管理員');
+define('_US_GROUP_USERS', '註冊用戶');
+define('_US_GROUP_ANONYMOUS', '匿名用戶');
+define('_US_LANGUAGE', '語言');
+define('_US_LANGUAGE_DESC', '選擇您帳號使用的語言。');

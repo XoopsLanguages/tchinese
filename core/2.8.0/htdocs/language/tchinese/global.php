@@ -277,3 +277,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [tchinese] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', '顯示密碼');
+define('_HIDE_PASSWORD', '隱藏密碼');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', '帳號未儲存：無法讀取其目前的等級。請再試一次。');
+define('_XOBJ_ERR_LEVEL_DEVICES', '帳號未啟用：無法清除其已記住的裝置。請再試一次。');
+define('_XOBJ_ERR_LEVEL_CHANGED', '帳號未儲存：其等級在此期間已被他人變更。請重新載入該帳號後再試一次。');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', '無法儲存帳號。');

@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', '記住我');
 define('_MB_SYSTEM_BLOCK_HEIGHT', '區塊高度（行數）');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "自 XOOPS 2.5.11 起，'等待內容'區塊已棄用，請使用 Waiting 模組");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', '語言');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', '語言顯示方式');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', '旗幟網格');
+define('_MB_SYSTEM_LANGUAGE_BOTH', '旗幟和原文名稱');
+define('_MB_SYSTEM_LANGUAGE_NAMES', '僅原文名稱');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', '下拉式選單');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', '欄數（1–12）');
+define('_MB_SYSTEM_LANGUAGE_SIZE', '旗幟寬度（像素，16–48）');

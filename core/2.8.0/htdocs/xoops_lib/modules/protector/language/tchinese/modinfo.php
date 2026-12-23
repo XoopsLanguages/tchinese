@@ -124,4 +124,7 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', '概覽');
     define($constpref . '_BANIP_TIME0DSC', '自動禁用 IP 的懲罰時間（秒）');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'XML-RPC 和 XOOPS 2.0.9.2 的漏洞');
 }
